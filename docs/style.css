@@ -1,0 +1,15 @@
+:root{color-scheme:dark;font-family:Segoe UI,Arial,sans-serif;background:#081421;color:#f5f7ff}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;min-height:100svh;display:grid;place-items:center;padding:36px 20px;background:radial-gradient(ellipse at 50% 37%,#342b594d,transparent 57%),radial-gradient(circle at 13% 22%,#d5e2ffb3 0 1px,transparent 1.7px),radial-gradient(circle at 78% 17%,#d5e2ff99 0 1px,transparent 1.7px),radial-gradient(circle at 87% 67%,#d5e2ff80 0 1px,transparent 1.7px),radial-gradient(circle at 21% 78%,#d5e2ff80 0 1px,transparent 1.7px),radial-gradient(circle at 62% 84%,#d5e2ff99 0 1px,transparent 1.7px),radial-gradient(circle at 36% 12%,#d5e2ff66 0 1px,transparent 1.7px),linear-gradient(145deg,#0c1d30,#070f1a)}
+main{width:min(100%,420px);text-align:center;padding:32px 0 22px}
+.brand{margin-bottom:38px}
+.logo{display:block;max-width:46vw;height:auto;margin:0 auto;border-radius:34px;box-shadow:0 0 0 1px #e6daff26,0 18px 65px #7150ce29}
+h1{font-size:clamp(36px,7vw,44px);line-height:1.15;letter-spacing:-1.5px;margin:22px 0 0;font-weight:650}
+.download{min-height:66px;padding:18px 28px;display:flex;justify-content:center;align-items:center;gap:12px;width:100%;border:1px solid #f4d790;border-radius:14px;background:linear-gradient(135deg,#f2d790,#d7b568);color:#152238;text-decoration:none;font-size:21px;font-weight:700;line-height:1.3;box-shadow:0 6px 24px #d7b56818;transition:background .15s,box-shadow .15s,transform .15s}
+.download:hover{background:#f7dfa3;box-shadow:0 8px 32px #e9c77c30;transform:translateY(-2px)}
+.download:active{transform:translateY(0)}
+.download:focus-visible{outline:3px solid #b5dcff;outline-offset:6px}
+.download svg{flex:none}
+p{color:#a9b9cc;margin:17px 0 0;font-size:15px;line-height:1.5}
+@media(max-width:380px){body{padding:24px}.download{font-size:18px;padding:18px 16px}.brand{margin-bottom:30px}}
+@media(prefers-reduced-motion:reduce){.download{transition:none}.download:hover{transform:none}}
