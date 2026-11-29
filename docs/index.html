@@ -3,24 +3,54 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#081421">
-  <meta name="description" content="Téléchargez Orbite, l’application de mathématiques pour Windows.">
+  <meta name="color-scheme" content="dark">
+  <meta name="description" content="Télécharge Orbite avec les ressources de ta classe, puis crée ton compte dans l’application.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
   <title>Télécharger Orbite</title>
-  <link rel="icon" type="image/png" href="./assets/logo-orbite.png">
-  <link rel="stylesheet" href="./style.css">
-  <script src="./download.js" defer></script>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
 </head>
 <body>
+  <div class="stars" aria-hidden="true"></div>
+  <header class="site-header">
+    <a class="brand" href="./" aria-label="Orbite, page de téléchargement"><span class="brand-mark" aria-hidden="true"></span>Orbite</a>
+    <span class="platform">Pour Windows</span>
+  </header>
   <main>
-    <div class="brand">
-      <img class="logo" src="./assets/logo-orbite.png" width="168" height="168" alt="Logo d’Orbite">
-      <h1>Orbite</h1>
-    </div>
-    <a class="download" id="download" href="https://github.com/orbiteapp/orbite-releases/releases/download/v0.6.50/Orbite-Installation-0.6.50-x64.exe" download="Orbite-Installation-0.6.50-x64.exe" aria-describedby="platform">
-      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>
-      <span>Télécharger Orbite</span>
-    </a>
-    <p id="platform">Pour Windows 64 bits</p>
+    <section class="hero" aria-labelledby="page-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span aria-hidden="true">✦</span> Mathématiques au lycée</p>
+        <h1 id="page-title">Ta prochaine<br>exploration<br><span>commence ici.</span></h1>
+        <p class="intro">Choisis ta classe et télécharge Orbite avec ses ressources. Tu créeras ton compte directement dans l’application.</p>
+        <p class="included">Cours, exercices, indications et corrigés : les ressources publiées pour ta classe sont réunies dans le téléchargement.</p>
+        <div class="planet" aria-hidden="true"><span class="planet-ring"></span></div>
+      </div>
+      <section class="download-card" aria-labelledby="download-title">
+        <p class="card-step">PREMIÈRE ÉTAPE</p>
+        <h2 id="download-title">Choisis ta classe</h2>
+        <p class="card-intro">Elle sera déjà renseignée à la création de ton compte.</p>
+        <label for="class-choice">Ta classe</label>
+        <select id="class-choice" aria-describedby="class-help" disabled>
+          <option value="">Chargement des classes…</option>
+        </select>
+        <p id="class-help" class="field-help">Seules les classes ouvertes aux inscriptions sont proposées.</p>
+        <div id="selection-summary" class="selection-summary" hidden>
+          <span class="package-icon" aria-hidden="true">↓</span>
+          <div><strong id="package-title"></strong><span id="package-size"></span></div>
+        </div>
+        <a id="download" class="download-button" aria-disabled="true" tabindex="-1"><span id="download-label">Choisis une classe pour télécharger</span><span aria-hidden="true">↗</span></a>
+        <p id="status" class="status" role="status" aria-live="polite">Chargement des classes disponibles…</p>
+        <p class="registration-note"><span aria-hidden="true">✓</span> À l’inscription, la classe choisie ici sera verrouillée. Vérifie ton choix avant de télécharger.</p>
+        <p class="access-note">Internet est nécessaire pour créer ton compte et activer l’accès aux ressources. Aucun compte GitHub n’est nécessaire.</p>
+        <noscript><p class="noscript">Active JavaScript pour afficher les classes disponibles et choisir ton téléchargement.</p></noscript>
+      </section>
+    </section>
+    <section class="steps" aria-label="Les étapes de l’installation">
+      <article><span class="step-number">01</span><div><h2>Télécharge</h2><p>L’application et les ressources de ta classe sont dans le même installateur.</p></div></article>
+      <article><span class="step-number">02</span><div><h2>Installe Orbite</h2><p>Ouvre le fichier téléchargé et suis les étapes sur ton ordinateur.</p></div></article>
+      <article><span class="step-number">03</span><div><h2>Crée ton compte</h2><p>Retrouve ta classe dans Orbite et active tes ressources déjà téléchargées.</p></div></article>
+    </section>
   </main>
+  <footer><span>Orbite · Apprendre, s’entraîner, progresser.</span><span id="version"></span></footer>
 </body>
 </html>
