@@ -1,11 +1,11 @@
-# Orbite — téléchargements Windows
+# [Télécharger Orbite — choisir ma classe](https://orbiteapp.github.io/orbite-releases/)
 
-Ce dépôt est réservé à la distribution des installateurs Windows x64 et des mises à jour de l’application Orbite, une application de mathématiques pour le lycée général et technologique.
+Orbite accompagne le travail en mathématiques au lycée, sur **Windows 64 bits (x64)**.
 
-Les programmes sont proposés dans la rubrique **Releases**. Choisissez l’installateur `Orbite-Installation-<version>-x64.exe` de la version souhaitée.
+1. **Choisis ta classe** sur la page de téléchargement.
+2. **Télécharge l’installateur et ouvre-le** : il réunit l’application et les ressources publiées pour cette classe.
+3. **Crée ton compte élève dans Orbite**. La classe choisie au téléchargement est préremplie et verrouillée à l’inscription.
 
-Les cours, exercices, évaluations, corrections, comptes et résultats des élèves ne sont pas hébergés dans ce dépôt. Les contenus pédagogiques restent distribués par le service Google privé d’Orbite.
+Les ressources incluses sont **chiffrées dans l’installateur** et leur accès est activé après une inscription autorisée. Elles comprennent les cours, exercices, indications, corrigés et évaluations déjà publiés pour la classe choisie, selon leur disponibilité.
 
-Orbite conserve sur l’ordinateur les contenus téléchargés pour permettre le travail hors connexion. L’inscription initiale et les échanges avec les services en ligne nécessitent une connexion Internet.
-
-Les versions publiées sont des versions de travail destinées aux essais du projet.
+**Internet est nécessaire pour créer le compte et effectuer la première activation. Aucun compte GitHub n’est nécessaire.**
