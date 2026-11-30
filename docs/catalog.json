@@ -1,34 +1,34 @@
 {
   "schema": 1,
-  "version": "0.6.53",
+  "version": "0.6.54",
   "classes": [
     {
       "id": "class-premiere-generale-tronc-commun",
       "label": "Première — Générale · mathématiques hors spécialité",
-      "bundleId": "bundle-92716ec5-deb5-461a-9f4b-e04405c5ec5b",
-      "downloadUrl": "https://github.com/orbiteapp/orbite-releases/releases/download/v0.6.53/Orbite-Installation-0.6.53-class-premiere-generale-tronc-commun-x64.exe",
-      "size": 180753281
+      "bundleId": "bundle-28b28aea-2e12-49d9-a3ee-6ca24f5d91a3",
+      "downloadUrl": "https://github.com/orbiteapp/orbite-releases/releases/download/v0.6.54/Orbite-Installation-0.6.54-class-premiere-generale-tronc-commun-x64.exe",
+      "size": 180758145
     },
     {
       "id": "class-premiere-st2s",
       "label": "Première — ST2S",
-      "bundleId": "bundle-e180d8b4-f50f-4b3b-ad78-c092a3e1f84a",
-      "downloadUrl": "https://github.com/orbiteapp/orbite-releases/releases/download/v0.6.53/Orbite-Installation-0.6.53-class-premiere-st2s-x64.exe",
-      "size": 193102040
+      "bundleId": "bundle-5fca42e8-c21b-461b-846a-ca906a738786",
+      "downloadUrl": "https://github.com/orbiteapp/orbite-releases/releases/download/v0.6.54/Orbite-Installation-0.6.54-class-premiere-st2s-x64.exe",
+      "size": 193106893
     },
     {
       "id": "seconde-gt",
       "label": "Seconde générale et technologique",
-      "bundleId": "bundle-27ce92e3-56bf-4719-a1f8-5c8183be2109",
-      "downloadUrl": "https://github.com/orbiteapp/orbite-releases/releases/download/v0.6.53/Orbite-Installation-0.6.53-seconde-gt-x64.exe",
-      "size": 214447928
+      "bundleId": "bundle-16382bed-c475-407a-8b20-1d7bd97a2c8f",
+      "downloadUrl": "https://github.com/orbiteapp/orbite-releases/releases/download/v0.6.54/Orbite-Installation-0.6.54-seconde-gt-x64.exe",
+      "size": 214452786
     },
     {
       "id": "terminale-generale",
       "label": "Terminale générale — spécialité mathématiques",
-      "bundleId": "bundle-1314f065-d581-412b-8946-64801b679362",
-      "downloadUrl": "https://github.com/orbiteapp/orbite-releases/releases/download/v0.6.53/Orbite-Installation-0.6.53-terminale-generale-x64.exe",
-      "size": 205227144
+      "bundleId": "bundle-096ce93e-509d-4fa2-b559-3f0764685766",
+      "downloadUrl": "https://github.com/orbiteapp/orbite-releases/releases/download/v0.6.54/Orbite-Installation-0.6.54-terminale-generale-x64.exe",
+      "size": 205231994
     }
   ]
 }
