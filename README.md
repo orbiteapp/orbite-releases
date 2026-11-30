@@ -1,11 +1,13 @@
-# [Télécharger Orbite — choisir ma classe](https://orbiteapp.github.io/orbite-releases/)
+![Orbite](docs/assets/logo-orbite.png)
 
-Orbite accompagne le travail en mathématiques au lycée, sur **Windows 64 bits (x64)**.
+# [Télécharger Orbite](https://orbiteapp.github.io/orbite-releases/)
 
-1. **Choisis ta classe** sur la page de téléchargement.
-2. **Télécharge l’installateur et ouvre-le** : il réunit l’application et les ressources publiées pour cette classe.
-3. **Crée ton compte élève dans Orbite**. La classe choisie au téléchargement est préremplie et verrouillée à l’inscription.
+Un seul téléchargement pour **Orbite et les ressources publiées de toutes les classes disponibles**, sur Windows 64 bits (x64).
 
-Les ressources incluses sont **chiffrées dans l’installateur** et leur accès est activé après une inscription autorisée. Elles comprennent les cours, exercices, indications, corrigés et évaluations déjà publiés pour la classe choisie, selon leur disponibilité.
+1. Télécharge puis ouvre l’installateur depuis la page officielle.
+2. Termine l’installation et lance Orbite.
+3. Connecte-toi ou crée ton compte élève, puis choisis ta classe dans le formulaire d’inscription.
 
-**Internet est nécessaire pour créer le compte et effectuer la première activation. Aucun compte GitHub n’est nécessaire.**
+Les ressources incluses restent chiffrées. Seuls les contenus de la classe autorisée sont activés pour le compte. Ils comprennent les cours, exercices, indications, corrigés et évaluations déjà publiés, selon leur disponibilité.
+
+Internet est nécessaire pour créer le compte et effectuer la première activation. Aucun compte GitHub n’est nécessaire.
