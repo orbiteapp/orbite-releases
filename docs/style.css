@@ -11,5 +11,8 @@ h1{font-size:clamp(36px,7vw,44px);line-height:1.15;letter-spacing:-1.5px;margin:
 .download:focus-visible{outline:3px solid #b5dcff;outline-offset:6px}
 .download svg{flex:none}
 p{color:#a9b9cc;margin:17px 0 0;font-size:15px;line-height:1.5}
+#download-meta{font-size:13px;margin-top:6px;color:#bac8d8}
+.intro{margin-top:24px;color:#d2dbea}
+.note{font-size:13px;line-height:1.6;margin-top:12px}
 @media(max-width:380px){body{padding:24px}.download{font-size:18px;padding:18px 16px}.brand{margin-bottom:30px}}
 @media(prefers-reduced-motion:reduce){.download{transition:none}.download:hover{transform:none}}
