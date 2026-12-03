@@ -2,12 +2,11 @@
 
 # [Télécharger Orbite](https://orbiteapp.github.io/orbite-releases/)
 
-Un seul téléchargement pour **Orbite et les ressources publiées des classes disponibles**, sur Windows 64 bits (x64).
+Orbite pour Windows 64 bits (x64).
 
 1. Télécharge puis ouvre l’installateur depuis la page officielle.
 2. Termine l’installation et lance Orbite.
 3. Connecte-toi ou crée ton compte élève, puis choisis ta classe dans le formulaire d’inscription.
+4. Dans « Mise à jour », choisis « Télécharger les contenus ».
 
-Le formulaire s’adapte aux écrans peu hauts et au zoom Windows. Les ressources incluses restent chiffrées ; seuls les contenus de la classe autorisée sont activés pour le compte. Les contenus publiés après la fabrication des packs sont récupérés par mise à jour.
-
-Internet est nécessaire pour créer le compte et effectuer la première activation. Aucun compte GitHub n’est nécessaire.
+Les comptes, résultats et progressions sont conservés lors d’une mise à jour. Internet est nécessaire pour créer le compte et télécharger les contenus autorisés ; aucun compte GitHub n’est nécessaire.
