@@ -1,8 +1,8 @@
 {
   "schema": 2,
   "mode": "standard",
-  "version": "0.6.62",
-  "url": "https://github.com/orbiteapp/orbite-releases/releases/download/v0.6.62/Orbite-Installation-0.6.62-x64.exe",
-  "size": 170183718,
-  "sha256": "5956752d05686d0c8749223a8cc9fe68877e4dfcdababe1cb2608b8f3f7931cb"
+  "version": "0.6.63",
+  "url": "https://github.com/orbiteapp/orbite-releases/releases/download/v0.6.63/Orbite-Installation-0.6.63-x64.exe",
+  "size": 170183417,
+  "sha256": "9e90f1b51e7eb2159bfe60bcab0be77a7ffe9854c848f193c6b63ee3c7ffb4a3"
 }
